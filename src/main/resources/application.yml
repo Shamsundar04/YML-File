@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: YML-File
+
+server:
+  port: 8080
+
+sham:
+  message:
+    welcome: "welcome to ashok it"
+    greet: "good morning"
+
+app:
+  security:
+    enabled: true
+    roles:
+      - ADMIN
+      - USER
